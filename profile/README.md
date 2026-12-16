@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./BIA_LOGO_CIRCULAR.webp" width="220" alt="Build Independent AI Logo">
+
 # BUILD INDEPENDENT AI
 
 ### Independent Software Engineering & Technology Research
